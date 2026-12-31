@@ -1,0 +1,5 @@
+openai>=1.30.0
+SpeechRecognition>=3.10.0
+gTTS>=2.5.0
+playsound3>=2.4.0
+pyaudiowpatch>=0.2.12.6
